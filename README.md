@@ -45,9 +45,10 @@ A custom heartshaped PCB featuring 10 LEDs running in a continuous loop, built e
 
 ## PCB
 
-<img width="735" height="605" alt="image" src="https://github.com/user-attachments/assets/06d10fa1-c1a7-4954-83e6-2b7be099226d" />
+<img width="995" height="786" alt="Screenshot 2026-12-03 195903" src="https://github.com/user-attachments/assets/4d37ddab-bf14-4c94-8aae-a1ce18164cdf" />
+<img width="889" height="785" alt="Screenshot 2026-12-03 195843" src="https://github.com/user-attachments/assets/574b7ee8-5c80-4ebe-aa76-14544d621297" />
+<img width="1020" height="783" alt="Screenshot 2026-12-03 195853" src="https://github.com/user-attachments/assets/a7230f00-c76c-451c-8577-4306fedc7e67" />
 
-<img width="750" height="627" alt="image" src="https://github.com/user-attachments/assets/72510d76-e294-4474-a7b8-668180a8bf2d" />
 
 ## Extras & Credits
 
